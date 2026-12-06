@@ -1,0 +1,14 @@
+name: ecg-teoinfo
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - ipykernel      # notebooks en VS Code
+  - pip
+  - pip:
+      - wfdb==6.1.0
