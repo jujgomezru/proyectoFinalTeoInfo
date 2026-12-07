@@ -5,3 +5,9 @@ data/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Figuras generadas con ver_ecg.py (por ahora no se versionan)
+/figuras/
+
+# Informe (por ahora no se versiona)
+/informe/
